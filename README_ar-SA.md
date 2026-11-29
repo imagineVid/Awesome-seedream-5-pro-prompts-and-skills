@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | إجمالي التعليمات | **142** |
 | مميز | **10** |
-| آخر تحديث | **السبت، ٢٨ نوفمبر ٢٠٢٦ في ٤:٣٣:٢٤ م UTC** |
+| آخر تحديث | **الأحد، ٢٩ نوفمبر ٢٠٢٦ في ١٢:٥٩:٤٨ ص UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[إرسال تعليمة](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمستودع](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-11-28T16:33:24.304Z</sub>
+<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-11-29T00:59:48.262Z</sub>
 
 </div>
