@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | মোট প্রম্পট | **142** |
 | নির্বাচিত | **10** |
-| শেষ আপডেট | **মঙ্গলবার, ১ ডিসেম্বর, ২০২৬ এ ১:৪৬:০১ PM UTC** |
+| শেষ আপডেট | **বুধবার, ২ ডিসেম্বর, ২০২৬ এ ১:২৭:২০ PM UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[প্রম্পট জমা দিন](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[এই রিপোতে Star দিন](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-01T13:46:01.129Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-02T13:27:20.291Z</sub>
 
 </div>

@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Jumlah Prompt | **142** |
 | Pilihan | **10** |
-| Kemas Kini Terakhir | **Selasa, 1 Disember 2026 pada 1:46:01 PTG UTC** |
+| Kemas Kini Terakhir | **Rabu, 2 Disember 2026 pada 1:27:20 PTG UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Hantar Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Star repo ini](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-01T13:46:01.170Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-02T13:27:20.339Z</sub>
 
 </div>
