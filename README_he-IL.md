@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | סך הפרומפטים | **142** |
 | נבחר | **10** |
-| עודכן לאחרונה | **יום שישי, 4 בדצמבר 2026 בשעה 10:03:49 UTC** |
+| עודכן לאחרונה | **יום שישי, 4 בדצמבר 2026 בשעה 20:13:20 UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[שליחת פרומפט](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[תנו Star לריפו](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-04T10:03:49.714Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-04T20:13:20.632Z</sub>
 
 </div>
