@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | மொத்த prompts | **142** |
 | சிறப்பு | **10** |
-| கடைசியாக புதுப்பிக்கப்பட்டது | **வியாழன், 3 டிசம்பர், 2026 அன்று 5:43:57 PM UTC** |
+| கடைசியாக புதுப்பிக்கப்பட்டது | **வெள்ளி, 4 டிசம்பர், 2026 அன்று 10:03:49 AM UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Prompt சமர்ப்பிக்கவும்](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[இந்த repo-க்கு Star கொடுங்கள்](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-03T17:43:57.817Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-04T10:03:49.747Z</sub>
 
 </div>
