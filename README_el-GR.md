@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Σύνολο prompts | **142** |
 | Επιλεγμένο | **10** |
-| Τελευταία ενημέρωση | **Δευτέρα 7 Δεκεμβρίου 2026 στις 5:47:07 π.μ. UTC** |
+| Τελευταία ενημέρωση | **Δευτέρα 7 Δεκεμβρίου 2026 στις 9:17:39 μ.μ. UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Υποβολή prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Κάντε Star στο repo](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-07T05:47:07.284Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-07T21:17:39.385Z</sub>
 
 </div>
