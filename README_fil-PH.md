@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Kabuuang Prompts | **142** |
 | Featured | **10** |
-| Huling Update | **Lunes, Disyembre 7, 2026 nang 9:17:39 PM UTC** |
+| Huling Update | **Martes, Disyembre 8, 2026 nang 9:27:34 AM UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Mag-submit ng Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[I-star ang repo](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-07T21:17:39.529Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-08T09:27:34.086Z</sub>
 
 </div>
