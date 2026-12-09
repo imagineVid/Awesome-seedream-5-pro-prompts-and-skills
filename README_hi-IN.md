@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | कुल prompts | **142** |
 | Featured | **10** |
-| अंतिम अपडेट | **मंगलवार, 8 दिसंबर 2026 को 10:57:20 pm UTC बजे** |
+| अंतिम अपडेट | **बुधवार, 9 दिसंबर 2026 को 9:06:24 am UTC बजे** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Category से browse करें
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Star history](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>अंतिम अपडेट: 2026-12-08T22:57:20.596Z</sub>
+<sub>अंतिम अपडेट: 2026-12-09T09:06:24.623Z</sub>
 
 </div>
