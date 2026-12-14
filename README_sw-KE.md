@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Jumla ya Prompt | **142** |
 | Iliyochaguliwa | **10** |
-| Ilisasishwa Mwisho | **Jumapili, 13 Desemba 2026 saa 11:16:05 UTC** |
+| Ilisasishwa Mwisho | **Jumatatu, 14 Desemba 2026 saa 03:03:59 UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Wasilisha Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Weka Star kwenye repo](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-13T11:16:05.806Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-14T03:03:59.372Z</sub>
 
 </div>
