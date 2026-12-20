@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Prompts စုစုပေါင်း | **142** |
 | Featured | **10** |
-| နောက်ဆုံး update | **၂၀၂၆ ဒီဇင်ဘာ ၂၀ တနင်္ဂနွေ UTC ၀၃:၁၆:၅၀** |
+| နောက်ဆုံး update | **၂၀၂၆ ဒီဇင်ဘာ ၂၀ တနင်္ဂနွေ UTC ၀၉:၅၂:၀၈** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Prompt submit လုပ်ရန်](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ဒီ repo ကို Star ပေးပါ](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-20T03:16:50.387Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-20T09:52:08.319Z</sub>
 
 </div>
