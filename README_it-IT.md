@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Prompt totali | **142** |
 | In evidenza | **10** |
-| Ultimo aggiornamento | **domenica 20 dicembre 2026 alle ore 23:00:02 UTC** |
+| Ultimo aggiornamento | **lunedì 21 dicembre 2026 alle ore 03:39:06 UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Come contribuire
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Storico star](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>Ultimo aggiornamento: 2026-12-20T23:00:02.159Z</sub>
+<sub>Ultimo aggiornamento: 2026-12-21T03:39:06.606Z</sub>
 
 </div>
