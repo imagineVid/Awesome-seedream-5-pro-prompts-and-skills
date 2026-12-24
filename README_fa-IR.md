@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | کل پرامپت‌ها | **142** |
 | برگزیده | **10** |
-| آخرین به‌روزرسانی | **۱۴۰۵ دی ۲, چهارشنبه ساعت ۲۱:۰۰:۱۱ (UTC)** |
+| آخرین به‌روزرسانی | **۱۴۰۵ دی ۳, پنجشنبه ساعت ۴:۳۶:۲۰ (UTC)** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[ارسال پرامپت](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[به این مخزن Star بدهید](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-23T21:00:11.681Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-24T04:36:20.025Z</sub>
 
 </div>
