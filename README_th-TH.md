@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | จำนวน prompt ทั้งหมด | **142** |
 | แนะนำ | **10** |
-| อัปเดตล่าสุด | **วันอาทิตย์ที่ 27 ธันวาคม พ.ศ. 2569 เวลา 10 นาฬิกา 54 นาที 58 วินาที UTC** |
+| อัปเดตล่าสุด | **วันอาทิตย์ที่ 27 ธันวาคม พ.ศ. 2569 เวลา 17 นาฬิกา 42 นาที 27 วินาที UTC** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Due to GitHub README length limits, only the first 120 regular prompts are displ
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ประวัติ Star](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>อัปเดตล่าสุด: 2026-12-27T10:54:58.235Z</sub>
+<sub>อัปเดตล่าสุด: 2026-12-27T17:42:27.493Z</sub>
 
 </div>
