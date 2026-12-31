@@ -406,7 +406,7 @@ Group multilingual samples by rendered language and local-text use case.
 |--------|-------|
 | Tổng số prompt | **142** |
 | Nổi bật | **10** |
-| Cập nhật lần cuối | **lúc 11:51:10 UTC Thứ Năm, 31 tháng 12, 2026** |
+| Cập nhật lần cuối | **lúc 19:24:25 UTC Thứ Năm, 31 tháng 12, 2026** |
 
 </div>
 
@@ -5626,6 +5626,6 @@ Cách đóng góp
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Lịch sử star](https://github.com/imaginevid-ai/Awesome-seedream-5-pro-prompts-and-skills)**
 
-<sub>Cập nhật lần cuối: 2026-12-31T11:51:10.196Z</sub>
+<sub>Cập nhật lần cuối: 2026-12-31T19:24:25.820Z</sub>
 
 </div>
